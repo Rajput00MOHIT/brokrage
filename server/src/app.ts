@@ -24,7 +24,7 @@ export function createApp() {
   app.use(helmet());
   app.use(
     cors({
-      origin: process.env.APP_BASE_URL || 'http://localhost:5173',
+      origin: process.env.APP_BASE_URL || 'http://localhost:5176',
       credentials: true,
     })
   );
